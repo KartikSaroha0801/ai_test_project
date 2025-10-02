@@ -1,0 +1,323 @@
+# AI Video Generator - Git Ignore File
+# Protects sensitive information and temporary files
+
+# =====================================================
+# SECURITY - API Keys & Environment Variables
+# =====================================================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+config.ini
+secrets.json
+api_keys.txt
+
+# =====================================================
+# GENERATED CONTENT - Videos & Images
+# =====================================================
+# Generated videos (can be large files)
+output/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Generated images and audio
+temp/
+generated_assets/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# But keep placeholder/demo files (add ! to include)
+!demo_assets/
+!screenshots/
+!docs/images/
+
+# =====================================================
+# PYTHON SPECIFIC
+# =====================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# =====================================================
+# IDE & EDITOR FILES
+# =====================================================
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.swp
+*.swo
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*~
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# =====================================================
+# OPERATING SYSTEM FILES
+# =====================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =====================================================
+# LOGS & DATABASES
+# =====================================================
+# Log files
+*.log
+logs/
+*.log.*
+log_*.txt
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# =====================================================
+# TEMPORARY & CACHE FILES
+# =====================================================
+# General temporary files
+*.tmp
+*.temp
+*.cache
+cache/
+.cache/
+
+# Node.js (if using any JS tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================================================
+# PROJECT SPECIFIC EXCLUSIONS
+# =====================================================
+# Character image cache
+character_cache/
+image_mapping.json
+
+# Audio processing temp files
+audio_processing/
+voice_cache/
+
+# Video processing temp files
+video_processing/
+moviepy_temp/
+ffmpeg_temp/
+
+# Model downloads
+models/
+*.pkl
+*.joblib
+
+# Large data files
+data/
+datasets/
+*.csv
+*.xlsx
+*.json
+!requirements.json
+!package.json
+!config.json.template
+
+# API response cache
+api_cache/
+response_cache/
+
+# Test outputs
+test_outputs/
+test_videos/
+test_images/
+
+# Backup files
+*.bak
+*.backup
+backup/
+
+# =====================================================
+# DOCUMENTATION EXCEPTIONS (Include These)
+# =====================================================
+# Include important documentation
+!README.md
+!LICENSE
+!CHANGELOG.md
+!CONTRIBUTING.md
+!docs/
+!.gitignore
+!requirements.txt
+!.env.template
+!setup.py
+!pyproject.toml
+
+# Include source code
+!src/
+!*.py
+!main.py
+
+# Include configuration templates
+!config/
+!templates/
+!examples/
